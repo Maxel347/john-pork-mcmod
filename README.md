@@ -70,6 +70,6 @@ This mod is provided as-is for personal use. Feel free to use it in modpacks wit
 
 ## Credits
 
-Made with way too many hours wasted and the help of God.
+Made with way too many hours wasted
 
 > *total hours wasted on this mod: 13*
