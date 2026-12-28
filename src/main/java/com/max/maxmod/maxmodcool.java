@@ -1,8 +1,3 @@
-//Never mess with this Code!!!!
-//Only me and God knows what this code does and how to edit and/or repair it
-//If you are reading this it means only God knows now
-//total hours wasted of my live:11
-//Please update counter
 
 package com.max.maxmod;
 
